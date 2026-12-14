@@ -97,5 +97,4 @@ Website ini menyajikan berbagai informasi mengenai The Tropical Ants Cafe, seper
 5. Pilih branch `main` dan folder `/ (root)`, lalu klik **Save**.
 6. Tunggu beberapa detik hingga link GitHub Pages muncul.
 
-## Tautan GitHub Pages
-🔗 [Project-Website-Cafe-Shop.git](https://github.com/Siindu/Project-Website-Cafe-Shop.git)
+
